@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Multi Gamers</title>
+
+  <style>
+    body {
+      background-color: rgb(46, 46, 46);
+      font-family: Arial, sans-serif;
+      color: white;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.5;
+    }
+
+    h1 {
+      color: white;
+      margin: 8px 0;
+      text-align: center;
+    }
+
+    .title-pill {
+      border: 1px solid rgb(121, 49, 121);
+      padding: 6px 12px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    p {
+      font-size: 150%; /* fixed from size → font-size */
+      margin-bottom: 20px;
+    }
+
+    img {
+      width: 100%;
+      max-width: 400px; /* responsive size */
+      display: block;
+      margin: 20px auto;
+    }
+    /* Form styles */
+    .contact-form {
+      max-width: 720px;
+      margin: 20px auto;
+      background: rgba(255,255,255,0.03);
+      padding: 18px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .contact-form label { display: block; margin: 8px 0 4px; color: #eaeaea; }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(0,0,0,0.25);
+      color: white;
+      font-size: 1rem;
+    }
+    .contact-form button {
+      margin-top: 12px;
+      padding: 10px 16px;
+      background: var(--accent, rgb(121,49,121));
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .note { color: var(--muted, #cfcfcf); font-size: 0.95rem; margin-top: 8px; }
+  </style>
+</head>
+
+<body>
+
+  <h1><span class="title-pill">Multi Gamers</span></h1>
+
+  <p>This link is highly recommended for children as they can enjoy and won't disturb you.</p>
+
+  <p>If there is any problem or anything else then contact us using the form below.</p>
+
+  <section class="contact-form" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact Us</h2>
+    <p class="note">Quick: replace the form `action` with your Formspree endpoint, Netlify form, or server handler.</p>
+
+    <form id="contactForm" action="https://formspree.io/f/your_form_id" method="POST">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required placeholder="Full name" />
+
+      <label for="email">Your email</label>
+      <input id="email" name="_replyto" type="email" required placeholder="name@example.com" />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required placeholder="Write your message..."></textarea>
+
+      <button type="submit">Send message</button>
+    </form>
+
+    <p class="note">Submission options: use Formspree (easy), Netlify Forms, or a server endpoint (PHP/Node). For simple local testing, set `action="mailto:you@example.com"` and `method="POST" enctype="text/plain"` (less reliable).</p>
+  </section>
+
+  <img src="download.png" alt="Kids gaming friendly icon">
+
+</body>
+</html>

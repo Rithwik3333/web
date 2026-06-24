@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Multi Gamers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #2e2e2e;
+      --text: #ffffff;
+      --accent: rgb(121, 49, 121);
+      --muted: #cfcfcf;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      background-color: var(--bg);
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      margin: 0;
+      padding: 20px;
+      line-height: 1.5;
+    }
+
+    h1 {
+      color: var(--text);
+      margin: 8px 0;
+      text-align: center;
+    }
+
+    .title-pill {
+      border: 1px solid var(--accent);
+      padding: 6px 12px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    h2 {
+      color: var(--text);
+      margin: 8px 0 4px;
+    }
+
+    .game-block {
+      text-align: center;
+      max-width: 800px;
+      margin: 28px auto;
+      padding: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+    }
+
+    .game-link {
+      color: inherit;
+      text-decoration: none;
+    }
+    .game-link:hover .bw-gradient,
+    .game-link:hover .link-underline {
+      text-decoration: underline;
+    }
+
+    .white-text { color: var(--text); }
+
+    .game-img {
+      width: 50%;
+      max-width: 250px;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px;
+      border-radius: 10px;
+    }
+
+    /* Gradient with visible fallback */
+    .bw-gradient {
+      color: var(--text); /* fallback color if background-clip not supported */
+      background: linear-gradient(to right, #000, #fff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: inline-block;
+    }
+
+    p { color: var(--muted); margin: 0.5rem 0 0; }
+
+    /* Optional small nav link style */
+    .top-nav {
+      max-width: 800px;
+      margin: 0 auto 10px;
+      text-align: left;
+    }
+    .top-nav a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .top-nav a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1><span class="title-pill">Multi Gamers</span></h1>
+
+  <!-- Optional: Back to home -->
+  <div class="top-nav">
+    <a href="index.html" class="link-underline">← Back to Home</a>
+  </div>
+
+  <!-- 8 Pool -->
+  <div class="game-block">
+    <!-- Make the image and title link to the same destination -->
+    <a class="game-link" href="8pool.html">
+      <figure style="margin:0">
+        <!-- If you have a higher-res image, add srcset like: srcset="8-pool@2x.jpeg 2x" -->
+        <img
+          class="game-img"
+          src="C:\Users\Owner\OneDrive - South Hampshire College Group\L2 Digital\web page\web\images/8pool.jpeg"
+          alt="8 Ball Pool cue and balls on a green table"
+        >
+        <!-- Optional: figcaption if you want a caption under the image -->
+        <!-- <figcaption class="white-text" style="margin-top:6px">8 Pool</figcaption> -->
+      </figure>
+    </a>
+
+    <h2 class="bw-gradient">
+      <a class="game-link" href="8pool.html"><span class="link-underline">8 Pool</span></a>
+    </h2>
+    <p class="white-text"><em>Content 10+</em></p>
+    <p>It's a board game where you hit the ball with a stick and try to pot it into a hole. If the black number 8 goes in too early, you lose.</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Multi Gamers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+        :root{
+            --bg: #2e2e2e;
+            --text: #ffffff;
+            --accent: rgb(121,49,121);
+            --muted: #cfcfcf;
+        }
+
+        /* Reset-ish */
+        * { box-sizing: border-box; }
+
+        body {
+            background-color: var(--bg);
+            font-family: Arial, sans-serif;
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+        header, main, footer { max-width: 960px; margin: 0 auto; }
+
+        h1, h2, h3, h4, h5 {
+            color: var(--text);
+            margin: 8px 0;
+        }
+        h1 { font-size: 2.2rem; text-align: center; }
+        h2, h3, h4, h5 { font-size: 1.4rem; }
+
+        .title-pill {
+            border: 1px solid var(--accent);
+            padding: 6px 12px;
+            border-radius: 6px;
+            display: inline-block;
+        }
+
+        .lead {
+            font-size: 1.4rem;
+            text-align: center;
+            margin: 0.5rem 0 0;
+            color: var(--text);
+        }
+
+        .game-block {
+            text-align: center;
+            max-width: 800px;
+            margin: 28px auto;
+            padding: 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 12px;
+        }
+
+        /* Make images scale nicely */
+        .game-img {
+            width: 50%;
+            max-width: 250px;
+            height: auto;
+            display: block;
+            margin: 0 auto 10px;
+            border-radius: 10px;
+        }
+
+        /* Optional: black→white gradient headings */
+        .bw-gradient {
+            background: linear-gradient(to right, #000, #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;      /* Fallback-aware */
+            display: inline-block;      /* Helps ensure the gradient applies to the text box */
+        }
+
+        .game-link {
+            text-decoration: none;
+            color: inherit;
+        }
+        .game-link:hover .bw-gradient,
+        .game-link:hover em {
+            text-decoration: underline;
+        }
+
+        p { color: var(--muted); margin: 0.5rem 0 0; }
+
+        /* Small screens */
+        @media (max-width: 480px) {
+            h1 { font-size: 1.8rem; }
+            .lead { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><span class="title-pill">Multi Gamers</span></h1>
+        <p class="lead">
+            <a class="game-link" href="contact.html"><em>Contact information</em></a>
+        </p>
+    </header>
+
+    <main>
+        <!-- Dhino Run -->
+        <section class="game-block" aria-labelledby="dhyno-run-title">
+            <a class="game-link" href="dhino-run.html" aria-label="Open Dhino Run">
+                <img class="game-img" src="C:\Users\Owner\OneDrive - South Hampshire College Group\L2 Digital\web page\web\images/dhino-run-icon.png" alt="Dhino Run icon" />
+            </a>
+            <h2 id="dhino-run-title" class="bw-gradient">
+                <a class="game-link" href="dhino-run.html"><em>Dhino Run</em></a>
+            </h2>
+            <p><em>Content 5+</em></p>
+            <p>This is the game where you run and jump when a cactus appears and also when flying dinos appear. They can be on the ground, at head level, or above.</p>
+        </section>
+
+        <!-- Minecraft -->
+        <section class="game-block" aria-labelledby="minecraft-title">
+            <a class="game-link" href="minecraft.html" aria-label="Open Minecraft">
+                <img class="game-img" src="C:\Users\Owner\OneDrive - South Hampshire College Group\L2 Digital\web page\web\images/minecraft-image.jpeg" alt="Minecraft screenshot" />
+            </a>
+            <h3 id="minecraft-title" class="bw-gradient">
+                <a class="game-link" href="minecraft.html"><em>Minecraft</em></a>
+            </h3>
+            <p><em>Content 8+</em></p>
+            <p>This is a game where you create everything and anything. The only limitation is your imagination. You can build, find, destroy, and more.</p>
+        </section>
+
+        <!-- 8 Pool -->
+        <section class="game-block" aria-labelledby="8-pool-title">
+            <a class="game-link" href="8pool.html" aria-label="Open 8 Pool">
+                <img class="game-img" src="C:\Users\Owner\OneDrive - South Hampshire College Group\L2 Digital\web page\web\images/8pool.jpeg" alt="8 Pool table close-up" />
+            </a>
+            <h4 id="eight-pool-title" class="bw-gradient">
+                <a class="game-link" href="8pool.html"><em>8 Pool</em></a>
+            </h4>
+            <p><em>Content 10+</em></p>
+            <p>It's a board game where you hit the ball with a stick and try to pot it into a hole. If the black number 8 goes in too early, you lose.</p>
+        </section>
+
+        <!-- Chess -->
+        <section class="game-block" aria-labelledby="chess-title">
+            <a class="game-link" href="chess.html" aria-label="Open Chess">
+                <img class="game-img" src="C:\Users\Owner\OneDrive - South Hampshire College Group\L2 Digital\web page\web\images/chess-icon.png" alt="Chess pieces on a board" />
+            </a>
+            <h5 id="chess-title" class="bw-gradient">
+                <a class="game-link" href="chess.html"><em>Chess</em></a>
+            </h5>
+            <p><em>Content 4+</em></p>
+            <p>This is a game with infinite opening possibilities. The aim is to protect your king and checkmate your opponent's king.</p>
+        </section>
+    </main>
+</body>
+</html> 
